@@ -99,12 +99,12 @@
 <!-- PROJECTS:START -->
 | Project | What it is | Language | Last update |
 | --- | --- | --- | --- |
+| [trader](https://github.com/MarwanSummakieh/trader) | Python trading bot running a monthly ETF momentum rotation on Alpaca paper trading, plus a simulated crypto instance, with backtests, a FastAPI dashboard and Docker | Python | Dec 2026 |
 | [mediawan](https://github.com/MarwanSummakieh/mediawan) | Educational self-hosted media library app (Node.js, Express, SQLite) with catalog search, download-client integration, HLS playback, subtitles and watch history | Python | Nov 2026 |
 | [GraduationDemo](https://github.com/MarwanSummakieh/GraduationDemo) | Unity 6 third-person murder-mystery prototype on a carnival train: gather clues and testimony, build theories in a notebook, then accuse a suspect | C# | Oct 2026 |
 | [MarwanOS](https://github.com/MarwanSummakieh/MarwanOS) | Fedora/Universal Blue bootc image for PC1, a controller-only console OS with a Godot shell, gamescope session, Steam and Wine/Proton app support | GDScript | Oct 2026 |
 | [pc1-installers](https://github.com/MarwanSummakieh/pc1-installers) | Python worker that installs and launches Windows EXE/MSI apps in managed Wine/Proton prefixes for PC1, with a C bridge that makes setup wizards controller-friendly | Python | Oct 2026 |
 | [pc1-services](https://github.com/MarwanSummakieh/pc1-services) | PC1 session daemons in Python: a PipeWire audio manager and a D-Bus notification server that keeps a persistent inbox for the shell | Python | Oct 2026 |
-| [trader](https://github.com/MarwanSummakieh/trader) | Python trading bot running a monthly ETF momentum rotation on Alpaca paper trading, plus a simulated crypto instance, with backtests, a FastAPI dashboard and Docker | Python | Oct 2026 |
 | [pc1-shell](https://github.com/MarwanSummakieh/pc1-shell) | Godot 4 controller-first shell for PC1 (launcher, library, files, settings, on-screen keyboard) with an embedded Chromium browser built as a CEF GDExtension | GDScript | Oct 2026 |
 | [pc1-controllers](https://github.com/MarwanSummakieh/pc1-controllers) | Python evdev/uinput input broker for PC1 that exclusively grabs physical gamepads and hands games a gated virtual controller | Python | Oct 2026 |
 | [pc1-fdm](https://github.com/MarwanSummakieh/pc1-fdm) | Fork of Free Download Manager Classic (C++/MFC, HTTP and BitTorrent) adding a full-screen XInput controller UI so it runs as a PC1 app under Wine | C | Oct 2026 |
@@ -139,5 +139,5 @@ JavaScript  ██░░░░░░░░░░░░░░░░░░  1 repo
 <!-- LANGUAGES:END -->
 
 <!-- UPDATED:START -->
-<sub>22 public projects · updated automatically by GitHub Actions on 2026-11-17</sub>
+<sub>22 public projects · updated automatically by GitHub Actions on 2026-12-07</sub>
 <!-- UPDATED:END -->
