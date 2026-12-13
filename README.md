@@ -1,100 +1,75 @@
-<h1 align="center">Hi, I'm Marwan Summakieh 👋</h1>
+# Marwan Summakieh
 
-<p align="center">
-  Software engineer focused on front-end development, now building AI-driven apps, games and systems software.
-</p>
+Full-stack and systems engineer in Copenhagen. I build web apps, games, and a controller-only console OS for PC hardware, and my MSc thesis work is on simulated prosthetic vision.
 
-<p align="center">
-  <a href="https://marwansummakieh.me"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-marwansummakieh.me-111?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://github.com/MarwanSummakieh?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/All_repositories-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-</p>
+[Portfolio](https://marwansummakieh.me) · [All repositories](https://github.com/MarwanSummakieh?tab=repositories) · [PC1 roadmap](https://github.com/users/MarwanSummakieh/projects/3)
+
+**Languages and tools:** TypeScript, JavaScript, Python, C#, GDScript, Go, C · React, Next.js, Node.js, FastAPI · Unity, Godot · Linux, Docker, Vercel
 
 ---
 
-### 🧰 What I work with
-
-<p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white">
-  <img alt="Unity" src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white">
-  <img alt="Godot" src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white">
-  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
-  <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
-</p>
-
----
-
-### ⭐ Featured projects
+### Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎮 <a href="https://github.com/MarwanSummakieh/MarwanOS">PC1 / MarwanOS</a></h4>
+      <h4><a href="https://github.com/MarwanSummakieh/MarwanOS">PC1 / MarwanOS</a></h4>
       A console experience on PC hardware: boot into a custom Linux shell, then install and play games, browse the web and manage files using <b>only a controller</b>.
-      Split into components:
+      Components:
       <a href="https://github.com/MarwanSummakieh/pc1-shell">shell</a> ·
       <a href="https://github.com/MarwanSummakieh/pc1-controllers">controllers</a> ·
       <a href="https://github.com/MarwanSummakieh/pc1-installers">installers</a> ·
       <a href="https://github.com/MarwanSummakieh/pc1-services">services</a> ·
       <a href="https://github.com/MarwanSummakieh/pc1-fdm">downloads</a>
-      <br><br><sub>GDScript · Python · C · Linux · <a href="https://github.com/users/MarwanSummakieh/projects/3">roadmap</a></sub>
+      <br><br><sub>GDScript · Python · C · Fedora bootc · <a href="https://github.com/users/MarwanSummakieh/projects/3">roadmap</a></sub>
     </td>
     <td width="50%" valign="top">
-      <h4>⚔️ <a href="https://github.com/MarwanSummakieh/CnCGenerals-2026-09-05_23-08-25">Neon Frontier</a></h4>
+      <h4><a href="https://github.com/MarwanSummakieh/neon-frontier">Neon Frontier</a></h4>
       A single-player military RTS with two original factions, 52 unit and structure variants and a contested river valley. Build supply lines, research technology and break the enemy's defenses.
-      <br><br><sub>C# · Unity · <a href="https://github.com/MarwanSummakieh/CnCGenerals-2026-09-05_23-08-25/releases/latest">download for Windows</a></sub>
+      <br><br><sub>C# · Unity 6 · <a href="https://github.com/MarwanSummakieh/neon-frontier/releases/latest">Windows demo</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>✍️ <a href="https://github.com/MarwanSummakieh/storyroom">Storyroom</a></h4>
+      <h4><a href="https://github.com/MarwanSummakieh/storyroom">Storyroom</a></h4>
       A realtime collaborative novel-writing workspace with live cursors, scene chat, a story bible and CRDT-backed editing, so co-authors can write the same scene at once.
       <br><br><sub>TypeScript · Next.js · TipTap · Yjs · Hocuspocus · Prisma</sub>
     </td>
     <td width="50%" valign="top">
-      <h4>🕸️ <a href="https://github.com/MarwanSummakieh/social_graphs_project">The Architecture of Fate</a></h4>
+      <h4><a href="https://github.com/MarwanSummakieh/prosthetic-vision-simulator">Simulated Prosthetic Vision</a></h4>
+      MSc thesis work: real-time, depth-based walkable-space encoding for simulated prosthetic vision. RGB-D input, floor detection, scene encoding and phosphene rendering.
+      <br><br><sub>Python · NumPy · OpenCV · PyTorch · Research</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/MarwanSummakieh/trader">Trader</a></h4>
+      A trading research and execution bot. It runs a monthly ETF momentum rotation on Alpaca paper trading, with a live web dashboard and historical and prospective strategy comparisons.
+      <br><br><sub>Python · FastAPI · Docker · Alpaca API</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/MarwanSummakieh/elden-ring-lore-network">The Architecture of Fate</a></h4>
       A network-science and NLP study of the Elden Ring world, with an interactive explorer that recomputes communities, centrality and TF-IDF keywords live in the browser.
-      <br><br><sub>Python · Jupyter · NetworkX · <a href="https://marwansummakieh.github.io/social_graphs_project/">live demo</a></sub>
+      <br><br><sub>Python · Jupyter · NetworkX · Sigma.js · <a href="https://marwansummakieh.github.io/elden-ring-lore-network/">live explorer</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>👁️ <a href="https://github.com/MarwanSummakieh/real-time-video-feed-subsampling">Simulated Prosthetic Vision</a></h4>
-      Master's thesis work on real-time, depth-based walkable-space encoding for simulated prosthetic vision: RGB-D input, floor detection, scene encoding and phosphene rendering.
-      <br><br><sub>Python · Computer vision · Research</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📈 <a href="https://github.com/MarwanSummakieh/trader">Trader</a></h4>
-      A trading research and execution bot. It runs monthly ETF rotation on Alpaca paper trading, with a live web dashboard and historical vs. prospective strategy comparisons.
-      <br><br><sub>Python · Docker · Alpaca API</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/MarwanSummakieh/envira-loss-experience">Envira Loss Experience</a></h4>
-      An insurance loss-experience service with audited CSV loading, independent verification and a portfolio review UI. Reports loss ratios and claims by peril.
+      <h4><a href="https://github.com/MarwanSummakieh/envira-loss-experience">Envira Loss Experience</a></h4>
+      An insurance loss-experience service that validates its CSV inputs at startup, reports loss ratios and claims by peril in DKK, and ships a portfolio review UI and an independent totals verifier.
       <br><br><sub>Python · FastAPI · Docker</sub>
     </td>
     <td width="50%" valign="top">
-      <h4>🌐 <a href="https://github.com/MarwanSummakieh/marwan-summakieh">Portfolio</a></h4>
-      My personal site, with a project devlog and an AI assistant that answers questions about my work.
-      <br><br><sub>TypeScript · Next.js · <a href="https://marwansummakieh.me">marwansummakieh.me</a></sub>
+      <h4><a href="https://github.com/MarwanSummakieh/portfolio-site">Portfolio site</a></h4>
+      My personal site, with a devlog entry per project and an AI assistant that answers questions about my work.
+      <br><br><sub>TypeScript · Next.js · Tailwind · <a href="https://marwansummakieh.me">marwansummakieh.me</a></sub>
     </td>
   </tr>
 </table>
 
 ---
 
-### 📂 All projects
+### All public projects
 
 <!-- PROJECTS:START -->
 | Project | What it is | Language | Last update |
@@ -123,7 +98,7 @@
 | [Basket-Ball-VR](https://github.com/MarwanSummakieh/Basket-Ball-VR) | Small Unity VR basketball scene for Oculus headsets built with the XR Interaction Toolkit: grab the ball and shoot at a hoop | C# | Apr 2025 |
 <!-- PROJECTS:END -->
 
-### 📊 Languages across my repositories
+### Languages across my repositories
 
 <!-- LANGUAGES:START -->
 ```text
