@@ -3,7 +3,7 @@
   "exclude": ["MarwanSummakieh"],
   "includeForks": false,
   "descriptions": {
-    "MarwanOS": "Fedora/Universal Blue bootc image for PC1, a controller-only console OS with a Godot shell, gamescope session, Steam and Wine/Proton app support",
+    "MarwanOS": "PC1 / MarwanOS: a controller-only console OS on its own Yocto-built Linux image, with a Godot shell, Steam and Wine/Proton app support",
     "pc1-windows": "Earlier Windows-based PC1 attempt: unattended stripped Windows 11 install media, a C# host that runs as the shell, and an Electron controller UI",
     "pc1-shell": "Godot 4 controller-first shell for PC1 (launcher, library, files, settings, on-screen keyboard) with an embedded Chromium browser built as a CEF GDExtension",
     "pc1-controllers": "Python evdev/uinput input broker for PC1 that exclusively grabs physical gamepads and hands games a gated virtual controller",
