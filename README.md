@@ -21,7 +21,7 @@ Full-stack and systems engineer in Copenhagen. I build web apps, games, and a co
       <a href="https://github.com/MarwanSummakieh/pc1-installers">installers</a> ·
       <a href="https://github.com/MarwanSummakieh/pc1-services">services</a> ·
       <a href="https://github.com/MarwanSummakieh/pc1-fdm">downloads</a>
-      <br><br><sub>GDScript · Python · C · Fedora bootc · <a href="https://github.com/users/MarwanSummakieh/projects/3">roadmap</a></sub>
+      <br><br><sub>GDScript · Python · C · Yocto · <a href="https://github.com/users/MarwanSummakieh/projects/3">roadmap</a></sub>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/MarwanSummakieh/neon-frontier">Neon Frontier</a></h4>
@@ -93,7 +93,7 @@ Full-stack and systems engineer in Copenhagen. I build web apps, games, and a co
 | [neon-frontier](https://github.com/MarwanSummakieh/neon-frontier) | Neon Frontier: an original single-player RTS in Unity 6 with two factions, base building, power and supply economy, fog of war, aircraft and AI skirmishes | C# | Dec 2026 |
 | [pc1-services](https://github.com/MarwanSummakieh/pc1-services) | PC1 session daemons in Python: a PipeWire audio manager and a D-Bus notification server that keeps a persistent inbox for the shell | Python | Dec 2026 |
 | [pc1-installers](https://github.com/MarwanSummakieh/pc1-installers) | Python worker that installs and launches Windows EXE/MSI apps in managed Wine/Proton prefixes for PC1, with a C bridge that makes setup wizards controller-friendly | Python | Dec 2026 |
-| [MarwanOS](https://github.com/MarwanSummakieh/MarwanOS) | Fedora/Universal Blue bootc image for PC1, a controller-only console OS with a Godot shell, gamescope session, Steam and Wine/Proton app support | GDScript | Dec 2026 |
+| [MarwanOS](https://github.com/MarwanSummakieh/MarwanOS) | PC1 / MarwanOS: a controller-only console OS on its own Yocto-built Linux image, with a Godot shell, Steam and Wine/Proton app support | GDScript | Dec 2026 |
 | [basketball-vr](https://github.com/MarwanSummakieh/basketball-vr) | Small Unity VR basketball scene for Oculus headsets built with the XR Interaction Toolkit: grab the ball and shoot at a hoop | C# | Dec 2026 |
 | [murder-most-inconvenient](https://github.com/MarwanSummakieh/murder-most-inconvenient) | Unity 6 third-person murder-mystery prototype on a carnival train: gather clues and testimony, build theories in a notebook, then accuse a suspect | C# | Dec 2026 |
 <!-- PROJECTS:END -->
