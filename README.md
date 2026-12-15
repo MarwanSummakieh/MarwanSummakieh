@@ -74,26 +74,26 @@ Full-stack and systems engineer in Copenhagen. I build web apps, games, and a co
 <!-- PROJECTS:START -->
 | Project | What it is | Language | Last update |
 | --- | --- | --- | --- |
-| [fyne-terminal](https://github.com/MarwanSummakieh/fyne-terminal) | Minimal GUI terminal emulator in Go that runs bash in a pseudo-terminal and renders its output in a Fyne window | Go | Dec 2026 |
-| [trader](https://github.com/MarwanSummakieh/trader) · [live](https://trader.marwansummakieh.me) | Python trading bot running a monthly ETF momentum rotation on Alpaca paper trading, plus a simulated crypto instance, with backtests, a FastAPI dashboard and Docker | Python | Dec 2026 |
+| [MarwanOS](https://github.com/MarwanSummakieh/MarwanOS) | PC1 / MarwanOS: a controller-only console OS on its own Yocto-built Linux image, with a Godot shell, Steam and Wine/Proton app support | GDScript | Dec 2026 |
+| [pc1-installers](https://github.com/MarwanSummakieh/pc1-installers) | Python worker that installs and launches Windows EXE/MSI apps in managed Wine/Proton prefixes for PC1, with a C bridge that makes setup wizards controller-friendly | Python | Dec 2026 |
+| [pc1-shell](https://github.com/MarwanSummakieh/pc1-shell) | Godot 4 controller-first shell for PC1 (launcher, library, files, settings, on-screen keyboard) with an embedded Chromium browser built as a CEF GDExtension | GDScript | Dec 2026 |
 | [portfolio-site](https://github.com/MarwanSummakieh/portfolio-site) · [live](https://marwansummakieh.me) | Source for my portfolio site: Next.js, TypeScript and Tailwind, with a project devlog and an AI chat assistant that answers questions about my work | TypeScript | Dec 2026 |
+| [pc1-services](https://github.com/MarwanSummakieh/pc1-services) | PC1 session daemons in Python: a PipeWire audio manager and a D-Bus notification server that keeps a persistent inbox for the shell | Python | Dec 2026 |
+| [pc1-controllers](https://github.com/MarwanSummakieh/pc1-controllers) | Python evdev/uinput input broker for PC1 that exclusively grabs physical gamepads and hands games a gated virtual controller | Python | Dec 2026 |
 | [marusic](https://github.com/MarwanSummakieh/marusic) | Educational Spotify-style web player for YouTube Music, built on Node.js/Express with youtubei.js and yt-dlp, plus a PWA and a Kotlin Jetpack Compose Android client | HTML | Dec 2026 |
-| [elden-ring-lore-network](https://github.com/MarwanSummakieh/elden-ring-lore-network) · [live](https://marwansummakieh.github.io/elden-ring-lore-network/) | Network and NLP study of Elden Ring lore: a Python pipeline builds a graph from the Elden Ring Fan API, explored on an interactive Sigma.js site | Jupyter Notebook | Dec 2026 |
 | [mediawan](https://github.com/MarwanSummakieh/mediawan) | Educational self-hosted media library app (Node.js, Express, SQLite) with catalog search, download-client integration, HLS playback, subtitles and watch history | Python | Dec 2026 |
+| [trader](https://github.com/MarwanSummakieh/trader) · [live](https://trader.marwansummakieh.me) | Python trading bot running a monthly ETF momentum rotation on Alpaca paper trading, plus a simulated crypto instance, with backtests, a FastAPI dashboard and Docker | HTML | Dec 2026 |
+| [fyne-terminal](https://github.com/MarwanSummakieh/fyne-terminal) | Minimal GUI terminal emulator in Go that runs bash in a pseudo-terminal and renders its output in a Fyne window | Go | Dec 2026 |
+| [elden-ring-lore-network](https://github.com/MarwanSummakieh/elden-ring-lore-network) · [live](https://marwansummakieh.github.io/elden-ring-lore-network/) | Network and NLP study of Elden Ring lore: a Python pipeline builds a graph from the Elden Ring Fan API, explored on an interactive Sigma.js site | Jupyter Notebook | Dec 2026 |
 | [neural-network-from-scratch](https://github.com/MarwanSummakieh/neural-network-from-scratch) | Neural-network building blocks from scratch in Python and NumPy: neurons, dense layers, ReLU and softmax activations, and cross-entropy loss | Python | Dec 2026 |
-| [prosthetic-vision-simulator](https://github.com/MarwanSummakieh/prosthetic-vision-simulator) | Master's thesis simulator for prosthetic vision: turns depth video into phosphene patterns, using RANSAC floor detection or a small PyTorch model to highlight walkable space | Python | Dec 2026 |
 | [storyroom](https://github.com/MarwanSummakieh/storyroom) | Realtime collaborative novel-writing workspace with shared TipTap editing, live cursors, scene chat and a story bible, built on Next.js, Yjs, Hocuspocus and Prisma | TypeScript | Dec 2026 |
-| [envira-rainfall-exposure](https://github.com/MarwanSummakieh/envira-rainfall-exposure) | Interview task: FastAPI service and CLI that finds a Danish asset's nearest weather station and reports its wet days and highest three-day rainfall | Python | Dec 2026 |
+| [prosthetic-vision-simulator](https://github.com/MarwanSummakieh/prosthetic-vision-simulator) | Master's thesis simulator for prosthetic vision: turns depth video into phosphene patterns, using RANSAC floor detection or a small PyTorch model to highlight walkable space | Python | Dec 2026 |
 | [emergency-button](https://github.com/MarwanSummakieh/emergency-button) | Bachelor's project: React Native (Expo) app that sends your GPS location as an emergency alert, notifies nearby responders and shows danger zones on a map | TypeScript | Dec 2026 |
+| [envira-rainfall-exposure](https://github.com/MarwanSummakieh/envira-rainfall-exposure) | Interview task: FastAPI service and CLI that finds a Danish asset's nearest weather station and reports its wet days and highest three-day rainfall | Python | Dec 2026 |
 | [pc1-fdm](https://github.com/MarwanSummakieh/pc1-fdm) | Fork of Free Download Manager Classic (C++/MFC, HTTP and BitTorrent) adding a full-screen XInput controller UI so it runs as a PC1 app under Wine | C | Dec 2026 |
 | [envira-loss-experience](https://github.com/MarwanSummakieh/envira-loss-experience) | Interview task: FastAPI service that reports insurance loss experience by peril (premium, incurred loss, loss ratio, claims) in DKK, with a review UI and Docker | Python | Dec 2026 |
 | [pc1-windows](https://github.com/MarwanSummakieh/pc1-windows) | Earlier Windows-based PC1 attempt: unattended stripped Windows 11 install media, a C# host that runs as the shell, and an Electron controller UI | JavaScript | Dec 2026 |
-| [pc1-controllers](https://github.com/MarwanSummakieh/pc1-controllers) | Python evdev/uinput input broker for PC1 that exclusively grabs physical gamepads and hands games a gated virtual controller | Python | Dec 2026 |
-| [pc1-shell](https://github.com/MarwanSummakieh/pc1-shell) | Godot 4 controller-first shell for PC1 (launcher, library, files, settings, on-screen keyboard) with an embedded Chromium browser built as a CEF GDExtension | GDScript | Dec 2026 |
 | [neon-frontier](https://github.com/MarwanSummakieh/neon-frontier) | Neon Frontier: an original single-player RTS in Unity 6 with two factions, base building, power and supply economy, fog of war, aircraft and AI skirmishes | C# | Dec 2026 |
-| [pc1-services](https://github.com/MarwanSummakieh/pc1-services) | PC1 session daemons in Python: a PipeWire audio manager and a D-Bus notification server that keeps a persistent inbox for the shell | Python | Dec 2026 |
-| [pc1-installers](https://github.com/MarwanSummakieh/pc1-installers) | Python worker that installs and launches Windows EXE/MSI apps in managed Wine/Proton prefixes for PC1, with a C bridge that makes setup wizards controller-friendly | Python | Dec 2026 |
-| [MarwanOS](https://github.com/MarwanSummakieh/MarwanOS) | PC1 / MarwanOS: a controller-only console OS on its own Yocto-built Linux image, with a Godot shell, Steam and Wine/Proton app support | GDScript | Dec 2026 |
 | [basketball-vr](https://github.com/MarwanSummakieh/basketball-vr) | Small Unity VR basketball scene for Oculus headsets built with the XR Interaction Toolkit: grab the ball and shoot at a hoop | C# | Dec 2026 |
 | [murder-most-inconvenient](https://github.com/MarwanSummakieh/murder-most-inconvenient) | Unity 6 third-person murder-mystery prototype on a carnival train: gather clues and testimony, build theories in a notebook, then accuse a suspect | C# | Dec 2026 |
 <!-- PROJECTS:END -->
@@ -102,17 +102,17 @@ Full-stack and systems engineer in Copenhagen. I build web apps, games, and a co
 
 <!-- LANGUAGES:START -->
 ```text
-Python      ████████████████████  9 repos
-C#          ███████░░░░░░░░░░░░░  3 repos
-TypeScript  ███████░░░░░░░░░░░░░  3 repos
-GDScript    ████░░░░░░░░░░░░░░░░  2 repos
-C           ██░░░░░░░░░░░░░░░░░░  1 repo
-Go          ██░░░░░░░░░░░░░░░░░░  1 repo
-HTML        ██░░░░░░░░░░░░░░░░░░  1 repo
-JavaScript  ██░░░░░░░░░░░░░░░░░░  1 repo
+Python      ████████████████████  8 repos
+C#          ████████░░░░░░░░░░░░  3 repos
+TypeScript  ████████░░░░░░░░░░░░  3 repos
+GDScript    █████░░░░░░░░░░░░░░░  2 repos
+HTML        █████░░░░░░░░░░░░░░░  2 repos
+C           ███░░░░░░░░░░░░░░░░░  1 repo
+Go          ███░░░░░░░░░░░░░░░░░  1 repo
+JavaScript  ███░░░░░░░░░░░░░░░░░  1 repo
 ```
 <!-- LANGUAGES:END -->
 
 <!-- UPDATED:START -->
-<sub>22 public projects · updated automatically by GitHub Actions on 2026-12-14</sub>
+<sub>22 public projects · updated automatically by GitHub Actions on 2026-12-15</sub>
 <!-- UPDATED:END -->
