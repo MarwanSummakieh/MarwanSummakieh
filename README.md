@@ -13,7 +13,7 @@ Full-stack and systems engineer in Copenhagen. I build web apps, games, and a co
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/MarwanSummakieh/MarwanOS">PC1 / MarwanOS</a></h4>
+      <h4><a href="https://github.com/MarwanSummakieh/pc1-os">PC1</a></h4>
       A console experience on PC hardware: boot into a custom Linux shell, then install and play games, browse the web and manage files using <b>only a controller</b>.
       Components:
       <a href="https://github.com/MarwanSummakieh/pc1-shell">shell</a> ·
