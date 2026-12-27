@@ -74,6 +74,7 @@ Full-stack and systems engineer in Copenhagen. I build web apps, games, and a co
 <!-- PROJECTS:START -->
 | Project | What it is | Language | Last update |
 | --- | --- | --- | --- |
+| [helper-starter](https://github.com/MarwanSummakieh/helper-starter) | Starter: share your screen with a helper through a one-time code (Electron + WebRTC) | JavaScript | Dec 2026 |
 | [media](https://github.com/MarwanSummakieh/media) | Media: educational self-hosted media server for a NAS (Python, FastAPI, SQLite, FFmpeg) with library scanning, direct play/remux/transcode to HLS, subtitles, live TV and watch history | Python | Dec 2026 |
 | [pc1-windows](https://github.com/MarwanSummakieh/pc1-windows) | Earlier Windows-based PC1 attempt: unattended stripped Windows 11 install media, a C# host that runs as the shell, and an Electron controller UI | JavaScript | Dec 2026 |
 | [pc1-controllers](https://github.com/MarwanSummakieh/pc1-controllers) | Python evdev/uinput input broker for PC1 that exclusively grabs physical gamepads and hands games a gated virtual controller | Python | Dec 2026 |
@@ -107,12 +108,12 @@ C#          ████████░░░░░░░░░░░░  3 repo
 TypeScript  ████████░░░░░░░░░░░░  3 repos
 GDScript    █████░░░░░░░░░░░░░░░  2 repos
 HTML        █████░░░░░░░░░░░░░░░  2 repos
+JavaScript  █████░░░░░░░░░░░░░░░  2 repos
 C           ███░░░░░░░░░░░░░░░░░  1 repo
 Go          ███░░░░░░░░░░░░░░░░░  1 repo
-JavaScript  ███░░░░░░░░░░░░░░░░░  1 repo
 ```
 <!-- LANGUAGES:END -->
 
 <!-- UPDATED:START -->
-<sub>22 public projects · updated automatically by GitHub Actions on 2026-12-17</sub>
+<sub>23 public projects · updated automatically by GitHub Actions on 2026-12-27</sub>
 <!-- UPDATED:END -->
